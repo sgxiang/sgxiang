@@ -1,5 +1,6 @@
-## Hi there 👋
+📫 Project collaboration / job referrals / part-time work / questions. Contact Information: 
 
+sgxiang@gmail.com
 <!--
 **sgxiang/sgxiang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
