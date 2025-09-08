@@ -1,6 +1,8 @@
 📫 Project collaboration / job referrals / part-time work / questions. Contact Information: 
 
-sgxiang@gmail.com
+Email： sgxiang@gmail.com
+
+[Telegram](https://t.me/plouea)
 <!--
 **sgxiang/sgxiang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
